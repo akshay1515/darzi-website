@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/stitch_animation_widget.dart';
 import '../../../cms/presentation/cms_provider.dart';
@@ -32,7 +33,9 @@ class AdminDashboardPage extends StatelessWidget {
                   'Manage dynamic website content, monitor inquiries, and configure tailor modules.',
                   style: TextStyle(
                     fontSize: 14,
-                    color: isDark ? AppColors.textSecondaryDark : AppColors.textSecondaryLight,
+                    color: isDark
+                        ? AppColors.textSecondaryDark
+                        : AppColors.textSecondaryLight,
                   ),
                 ),
               ],
@@ -63,7 +66,9 @@ class AdminDashboardPage extends StatelessWidget {
               value: '${cms.newInquiriesCount}',
               subtitle: 'Pending atelier outreach',
               icon: Icons.notification_important_outlined,
-              color: cms.newInquiriesCount > 0 ? AppColors.accentRed : AppColors.accentGreen,
+              color: cms.newInquiriesCount > 0
+                  ? AppColors.accentRed
+                  : AppColors.accentGreen,
             ),
             _KpiCard(
               title: 'ACTIVE MODULES',
@@ -96,7 +101,9 @@ class AdminDashboardPage extends StatelessWidget {
                   color: isDark ? AppColors.darkCard : Colors.white,
                   borderRadius: BorderRadius.circular(20),
                   border: Border.all(
-                    color: isDark ? AppColors.borderDark : AppColors.borderLight,
+                    color: isDark
+                        ? AppColors.borderDark
+                        : AppColors.borderLight,
                   ),
                 ),
                 child: Column(
@@ -107,11 +114,18 @@ class AdminDashboardPage extends StatelessWidget {
                       children: [
                         Row(
                           children: const [
-                            Icon(Icons.inbox, color: AppColors.primaryCyan, size: 20),
+                            Icon(
+                              Icons.inbox,
+                              color: AppColors.primaryCyan,
+                              size: 20,
+                            ),
                             SizedBox(width: 8),
                             Text(
                               'Recent Atelier Inquiries',
-                              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                              style: TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
                             ),
                           ],
                         ),
@@ -125,7 +139,9 @@ class AdminDashboardPage extends StatelessWidget {
                     if (inquiries.isEmpty)
                       const Padding(
                         padding: EdgeInsets.all(32),
-                        child: Center(child: Text('No inquiries received yet.')),
+                        child: Center(
+                          child: Text('No inquiries received yet.'),
+                        ),
                       )
                     else
                       Column(
@@ -134,7 +150,9 @@ class AdminDashboardPage extends StatelessWidget {
                             margin: const EdgeInsets.only(bottom: 12),
                             padding: const EdgeInsets.all(14),
                             decoration: BoxDecoration(
-                              color: isDark ? AppColors.darkSurface : const Color(0xFFF8FAFC),
+                              color: isDark
+                                  ? AppColors.darkSurface
+                                  : const Color(0xFFF8FAFC),
                               borderRadius: BorderRadius.circular(12),
                             ),
                             child: Row(
@@ -143,30 +161,43 @@ class AdminDashboardPage extends StatelessWidget {
                                   width: 38,
                                   height: 38,
                                   decoration: BoxDecoration(
-                                    color: AppColors.primaryCyan.withValues(alpha: 0.15),
+                                    color: AppColors.primaryCyan.withValues(
+                                      alpha: 0.15,
+                                    ),
                                     shape: BoxShape.circle,
                                   ),
                                   child: const Center(
-                                    child: Icon(Icons.person, color: AppColors.primaryCyan, size: 20),
+                                    child: Icon(
+                                      Icons.person,
+                                      color: AppColors.primaryCyan,
+                                      size: 20,
+                                    ),
                                   ),
                                 ),
                                 const SizedBox(width: 14),
                                 Expanded(
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Row(
                                         children: [
                                           Text(
                                             inq.name,
-                                            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+                                            style: const TextStyle(
+                                              fontWeight: FontWeight.bold,
+                                              fontSize: 14,
+                                            ),
                                           ),
                                           const SizedBox(width: 8),
                                           Text(
                                             '• ${inq.atelierName}',
                                             style: TextStyle(
                                               fontSize: 12,
-                                              color: isDark ? AppColors.textSecondaryDark : AppColors.textSecondaryLight,
+                                              color: isDark
+                                                  ? AppColors.textSecondaryDark
+                                                  : AppColors
+                                                        .textSecondaryLight,
                                             ),
                                           ),
                                         ],
@@ -174,15 +205,22 @@ class AdminDashboardPage extends StatelessWidget {
                                       const SizedBox(height: 4),
                                       Text(
                                         inq.garments,
-                                        style: const TextStyle(fontSize: 12, color: AppColors.primaryCyan),
+                                        style: const TextStyle(
+                                          fontSize: 12,
+                                          color: AppColors.primaryCyan,
+                                        ),
                                       ),
                                     ],
                                   ),
                                 ),
                                 Container(
-                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 8,
+                                    vertical: 4,
+                                  ),
                                   decoration: BoxDecoration(
-                                    color: _statusColor(inq.status).withValues(alpha: 0.15),
+                                    color: _statusColor(inq.status)
+                                        .withValues(alpha: 0.15),
                                     borderRadius: BorderRadius.circular(6),
                                   ),
                                   child: Text(
@@ -214,7 +252,9 @@ class AdminDashboardPage extends StatelessWidget {
                   color: isDark ? AppColors.darkCard : Colors.white,
                   borderRadius: BorderRadius.circular(20),
                   border: Border.all(
-                    color: isDark ? AppColors.borderDark : AppColors.borderLight,
+                    color: isDark
+                        ? AppColors.borderDark
+                        : AppColors.borderLight,
                   ),
                 ),
                 child: Column(
@@ -222,11 +262,18 @@ class AdminDashboardPage extends StatelessWidget {
                   children: [
                     Row(
                       children: const [
-                        Icon(Icons.precision_manufacturing, color: AppColors.primaryCyan, size: 20),
+                        Icon(
+                          Icons.precision_manufacturing,
+                          color: AppColors.primaryCyan,
+                          size: 20,
+                        ),
                         SizedBox(width: 8),
                         Text(
                           'Sewing Stitch Canvas Diagnostic',
-                          style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
                       ],
                     ),
@@ -235,14 +282,17 @@ class AdminDashboardPage extends StatelessWidget {
                       'Live test bench of the custom vector sewing stitch animator from Darzi repository.',
                       style: TextStyle(
                         fontSize: 12,
-                        color: isDark ? AppColors.textSecondaryDark : AppColors.textSecondaryLight,
+                        color: isDark
+                            ? AppColors.textSecondaryDark
+                            : AppColors.textSecondaryLight,
                       ),
                     ),
                     const SizedBox(height: 16),
                     const Center(
                       child: StitchAnimationWidget(
                         size: 260,
-                        caption: 'Interactive Reciprocating Needle & Seam Canvas',
+                        caption:
+                            'Interactive Reciprocating Needle & Seam Canvas',
                       ),
                     ),
                   ],
@@ -391,7 +441,9 @@ class _KpiCard extends StatelessWidget {
             subtitle,
             style: TextStyle(
               fontSize: 12,
-              color: isDark ? AppColors.textSecondaryDark : AppColors.textSecondaryLight,
+              color: isDark
+                  ? AppColors.textSecondaryDark
+                  : AppColors.textSecondaryLight,
             ),
           ),
         ],
@@ -415,10 +467,12 @@ class _QuickEditButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return ActionChip(
       avatar: Icon(icon, size: 16, color: AppColors.primaryCyan),
-      label: Text(label, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+      label: Text(
+        label,
+        style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+      ),
       onPressed: onTap,
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
     );
   }
 }
-

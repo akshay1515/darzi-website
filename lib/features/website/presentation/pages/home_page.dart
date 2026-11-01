@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/animated_counter.dart';
 import '../../../../core/widgets/animated_section.dart';
@@ -7,8 +8,8 @@ import '../../../../core/widgets/hover_card.dart';
 import '../../../../core/widgets/parallax_hero_background.dart';
 import '../../../../core/widgets/responsive_layout.dart';
 import '../../../../core/widgets/section_header.dart';
-import '../../../../core/widgets/stitch_animation_widget.dart';
 import '../../../cms/presentation/cms_provider.dart';
+import '../../../../core/widgets/stitch_animation_widget.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -62,7 +63,8 @@ class _HomePageState extends State<HomePage> {
                           radius: 1.2,
                           colors: [
                             AppColors.primaryCyan.withValues(
-                                alpha: isDark ? 0.12 : 0.08),
+                              alpha: isDark ? 0.12 : 0.08,
+                            ),
                             Colors.transparent,
                           ],
                         ),
@@ -76,10 +78,7 @@ class _HomePageState extends State<HomePage> {
                         ? Row(
                             crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                              Expanded(
-                                flex: 6,
-                                child: _HeroCopy(hero: hero),
-                              ),
+                              Expanded(flex: 6, child: _HeroCopy(hero: hero)),
                               const SizedBox(width: 48),
                               Expanded(
                                 flex: 5,
@@ -89,8 +88,7 @@ class _HomePageState extends State<HomePage> {
                                   child: Center(
                                     child: StitchAnimationWidget(
                                       size: 380,
-                                      caption:
-                                          'Authentic Vector Sewing Stitch Canvas Engine • Extracted from Darzi Core',
+                                      caption: 'Authentic Vector Sewing Stitch Canvas Engine • Extracted from Darzi Core',
                                     ),
                                   ),
                                 ),
@@ -107,8 +105,7 @@ class _HomePageState extends State<HomePage> {
                                 child: Center(
                                   child: StitchAnimationWidget(
                                     size: 300,
-                                    caption:
-                                        'Authentic Vector Sewing Stitch Engine • Live Dart Canvas',
+                                    caption: 'Authentic Vector Sewing Stitch Engine • Live Dart Canvas',
                                   ),
                                 ),
                               ),
@@ -132,8 +129,9 @@ class _HomePageState extends State<HomePage> {
                 color: isDark ? AppColors.darkSurface : AppColors.cyan50,
                 border: Border.symmetric(
                   horizontal: BorderSide(
-                    color:
-                        isDark ? AppColors.borderDark : AppColors.borderLight,
+                    color: isDark
+                        ? AppColors.borderDark
+                        : AppColors.borderLight,
                   ),
                 ),
               ),
@@ -209,8 +207,7 @@ class _HomePageState extends State<HomePage> {
                     const SectionHeader(
                       badge: 'THE SARTORIAL ADVANTAGE',
                       title: 'Engineered for Real Tailor Shop Conditions',
-                      subtitle:
-                          'Generic cloud applications break when Wi-Fi cuts out in basement fitting suites. Darzi operates with 100% autonomy, keeping your workshop humming.',
+                      subtitle: 'Generic cloud applications break when Wi-Fi cuts out in basement fitting suites. Darzi operates with 100% autonomy, keeping your workshop humming.',
                     ),
                     const SizedBox(height: 50),
                     Wrap(
@@ -222,8 +219,7 @@ class _HomePageState extends State<HomePage> {
                           index: 0,
                           icon: Icons.offline_bolt_outlined,
                           title: '100% Offline SQLite Engine',
-                          description:
-                              'Drift SQLite embedded via Dart FFI. Store thousands of clients, body measurements, and active orders locally with zero cloud latency.',
+                          description: 'Drift SQLite embedded via Dart FFI. Store thousands of clients, body measurements, and active orders locally with zero cloud latency.',
                           tag: 'ARCHITECTURE',
                         ),
                         _buildFeatureCard(
@@ -231,8 +227,7 @@ class _HomePageState extends State<HomePage> {
                           index: 1,
                           icon: Icons.print_outlined,
                           title: 'Native ESC/POS Thermal Printing',
-                          description:
-                              'Direct thermal docket printing for cutting slips and artisan tokens over USB or LAN—no print dialog delays or network dependencies.',
+                          description: 'Direct thermal docket printing for cutting slips and artisan tokens over USB or LAN—no print dialog delays or network dependencies.',
                           tag: 'HARDWARE',
                         ),
                         _buildFeatureCard(
@@ -240,8 +235,7 @@ class _HomePageState extends State<HomePage> {
                           index: 2,
                           icon: Icons.straighten_outlined,
                           title: 'Anatomical 3D Measure Cards',
-                          description:
-                              'Structured fitting templates with posture variations, asymmetric adjustments, and historical progress across client visits.',
+                          description: 'Structured fitting templates with posture variations, asymmetric adjustments, and historical progress across client visits.',
                           tag: 'FITTING ROOM',
                         ),
                         _buildFeatureCard(
@@ -249,8 +243,7 @@ class _HomePageState extends State<HomePage> {
                           index: 3,
                           icon: Icons.assignment_ind_outlined,
                           title: 'Artisan "Assign Work" Dispatch',
-                          description:
-                              'Allocate individual coats, trousers, and vests to specialized artisans with live progress tracking and cutting docket slips.',
+                          description: 'Allocate individual coats, trousers, and vests to specialized artisans with live progress tracking and cutting docket slips.',
                           tag: 'WORKSHOP FLOOR',
                         ),
                         _buildFeatureCard(
@@ -258,8 +251,7 @@ class _HomePageState extends State<HomePage> {
                           index: 4,
                           icon: Icons.inventory_2_outlined,
                           title: 'Fabric Vault & Swatch Archive',
-                          description:
-                              'Track fabric bolts, roll meters, shrinkage margins, and high-resolution swatch photos with automatic order deductions.',
+                          description: 'Track fabric bolts, roll meters, shrinkage margins, and high-resolution swatch photos with automatic order deductions.',
                           tag: 'LOGISTICS',
                         ),
                         _buildFeatureCard(
@@ -267,8 +259,7 @@ class _HomePageState extends State<HomePage> {
                           index: 5,
                           icon: Icons.security_outlined,
                           title: 'Encrypted Data Sovereignty',
-                          description:
-                              'Your confidential client dimensions and billing figures remain in your possession. Export complete SQLite and JSON dumps anytime.',
+                          description: 'Your confidential client dimensions and billing figures remain in your possession. Export complete SQLite and JSON dumps anytime.',
                           tag: 'DATA PRIVACY',
                         ),
                       ],
@@ -291,8 +282,9 @@ class _HomePageState extends State<HomePage> {
                 color: isDark ? AppColors.darkSurface : Colors.white,
                 border: Border.symmetric(
                   horizontal: BorderSide(
-                    color:
-                        isDark ? AppColors.borderDark : AppColors.borderLight,
+                    color: isDark
+                        ? AppColors.borderDark
+                        : AppColors.borderLight,
                   ),
                 ),
               ),
@@ -302,8 +294,7 @@ class _HomePageState extends State<HomePage> {
                     const SectionHeader(
                       badge: 'PRODUCTION ORCHESTRATION',
                       title: 'From First Measurement to Final Delivery',
-                      subtitle:
-                          'Darzi standardizes the bespoke garment lifecycle with strict hierarchical status validation and sub-tailor accountability.',
+                      subtitle: 'Darzi standardizes the bespoke garment lifecycle with strict hierarchical status validation and sub-tailor accountability.',
                     ),
                     const SizedBox(height: 50),
                     Wrap(
@@ -316,8 +307,7 @@ class _HomePageState extends State<HomePage> {
                           index: 0,
                           step: '01',
                           title: 'Client Intake',
-                          subtitle:
-                              'Anatomical Measurements & Posture Flags',
+                          subtitle: 'Anatomical Measurements & Posture Flags',
                           icon: Icons.person_add_alt,
                           color: AppColors.primaryCyan,
                         ),
@@ -379,8 +369,7 @@ class _HomePageState extends State<HomePage> {
                     const SectionHeader(
                       badge: 'ATELIER TESTIMONIALS',
                       title: 'Trusted by Master Tailors Worldwide',
-                      subtitle:
-                          'Hear from bespoke couturiers and tailoring shop owners who switched from chaotic paper registers to Darzi.',
+                      subtitle: 'Hear from bespoke couturiers and tailoring shop owners who switched from chaotic paper registers to Darzi.',
                     ),
                     const SizedBox(height: 50),
                     Wrap(
@@ -391,8 +380,7 @@ class _HomePageState extends State<HomePage> {
                         _buildTestimonialCard(
                           context,
                           index: 0,
-                          quote:
-                              'In our basement cutting workshop, the internet cuts out ten times a day. With Darzi, our cutters print thermal slips continuously without a single glitch. It transformed our workflow.',
+                          quote: 'In our basement cutting workshop, the internet cuts out ten times a day. With Darzi, our cutters print thermal slips continuously without a single glitch. It transformed our workflow.',
                           author: 'Masterji R. K. Verma',
                           role: 'Master Cutter, Verma Bespoke Suits (Delhi)',
                           rating: 5,
@@ -400,8 +388,7 @@ class _HomePageState extends State<HomePage> {
                         _buildTestimonialCard(
                           context,
                           index: 1,
-                          quote:
-                              'Handling bridal lehengas with multi-garment blouses and dupattas was a nightmare on spreadsheets. Darzi\'s multi-product order tabs and posture notes cut our alteration rates in half.',
+                          quote: 'Handling bridal lehengas with multi-garment blouses and dupattas was a nightmare on spreadsheets. Darzi\'s multi-product order tabs and posture notes cut our alteration rates in half.',
                           author: 'Priya Sundaram',
                           role: 'Creative Director, Sundaram Couture (Mumbai)',
                           rating: 5,
@@ -409,8 +396,7 @@ class _HomePageState extends State<HomePage> {
                         _buildTestimonialCard(
                           context,
                           index: 2,
-                          quote:
-                              'The offline data ownership guarantee was the deciding factor. Our high-profile clients value their privacy. Darzi keeps all measurement records safely encrypted on our local Mac.',
+                          quote: 'The offline data ownership guarantee was the deciding factor. Our high-profile clients value their privacy. Darzi keeps all measurement records safely encrypted on our local Mac.',
                           author: 'Charles Sterling',
                           role: 'Founder, Sterling & Sons Sartorial (London)',
                           rating: 5,
@@ -433,8 +419,10 @@ class _HomePageState extends State<HomePage> {
               margin: const EdgeInsets.only(bottom: 60),
               child: MaxContentWidth(
                 child: Container(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 40, vertical: 60),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 40,
+                    vertical: 60,
+                  ),
                   decoration: BoxDecoration(
                     gradient: const LinearGradient(
                       colors: [Color(0xFF0E2D33), Color(0xFF152023)],
@@ -483,9 +471,10 @@ class _HomePageState extends State<HomePage> {
                           'Join hundreds of master tailors who operate with zero cloud lag, seamless thermal docket printing, and absolute measurement privacy.',
                           textAlign: TextAlign.center,
                           style: TextStyle(
-                              fontSize: 16,
-                              color: Color(0xFF94A3B8),
-                              height: 1.5),
+                            fontSize: 16,
+                            color: Color(0xFF94A3B8),
+                            height: 1.5,
+                          ),
                         ),
                       ),
                       const SizedBox(height: 32),
@@ -498,10 +487,13 @@ class _HomePageState extends State<HomePage> {
                             onPressed: () => context.go('/contact'),
                             icon: const Icon(Icons.calendar_month, size: 18),
                             label: const Text(
-                                'Schedule Private Atelier Walkthrough'),
+                              'Schedule Private Atelier Walkthrough',
+                            ),
                             style: ElevatedButton.styleFrom(
                               padding: const EdgeInsets.symmetric(
-                                  horizontal: 28, vertical: 18),
+                                horizontal: 28,
+                                vertical: 18,
+                              ),
                             ),
                           ),
                           OutlinedButton.icon(
@@ -510,10 +502,13 @@ class _HomePageState extends State<HomePage> {
                             label: const Text('Explore Technical Specs'),
                             style: OutlinedButton.styleFrom(
                               padding: const EdgeInsets.symmetric(
-                                  horizontal: 24, vertical: 18),
+                                horizontal: 24,
+                                vertical: 18,
+                              ),
                               foregroundColor: Colors.white,
                               side: const BorderSide(
-                                  color: AppColors.primaryCyan),
+                                color: AppColors.primaryCyan,
+                              ),
                             ),
                           ),
                         ],
@@ -632,8 +627,11 @@ class _HeroCopy extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Icon(Icons.offline_pin,
-                    size: 14, color: AppColors.primaryCyan),
+                const Icon(
+                  Icons.offline_pin,
+                  size: 14,
+                  color: AppColors.primaryCyan,
+                ),
                 const SizedBox(width: 6),
                 Text(
                   hero.badge,
@@ -721,8 +719,11 @@ class _HeroCopy extends StatelessWidget {
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Icon(Icons.check_circle,
-                      size: 16, color: AppColors.accentGreen),
+                  const Icon(
+                    Icons.check_circle,
+                    size: 16,
+                    color: AppColors.accentGreen,
+                  ),
                   const SizedBox(width: 6),
                   Text(
                     pill.title,
@@ -757,8 +758,10 @@ class _HeroCopy extends StatelessWidget {
                 icon: const Icon(Icons.arrow_forward, size: 18),
                 label: Text(hero.primaryCtaText),
                 style: ElevatedButton.styleFrom(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 26, vertical: 18),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 26,
+                    vertical: 18,
+                  ),
                 ),
               ),
               OutlinedButton.icon(
@@ -766,8 +769,10 @@ class _HeroCopy extends StatelessWidget {
                 icon: const Icon(Icons.calendar_today, size: 16),
                 label: Text(hero.secondaryCtaText),
                 style: OutlinedButton.styleFrom(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 22, vertical: 18),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 22,
+                    vertical: 18,
+                  ),
                 ),
               ),
             ],
@@ -821,8 +826,8 @@ class _FeatureCardState extends State<_FeatureCard> {
             color: _hovered
                 ? AppColors.primaryCyan.withValues(alpha: 0.5)
                 : isDark
-                    ? AppColors.borderDark
-                    : AppColors.borderLight,
+                ? AppColors.borderDark
+                : AppColors.borderLight,
             width: _hovered ? 1.5 : 1.0,
           ),
           boxShadow: [
@@ -851,19 +856,25 @@ class _FeatureCardState extends State<_FeatureCard> {
                       color: isDark ? AppColors.darkPill : AppColors.cyan50,
                       borderRadius: BorderRadius.circular(12),
                       border: Border.all(
-                        color: AppColors.primaryCyan
-                            .withValues(alpha: _hovered ? 0.6 : 0.3),
+                        color: AppColors.primaryCyan.withValues(
+                          alpha: _hovered ? 0.6 : 0.3,
+                        ),
                       ),
                     ),
                     child: Center(
-                      child: Icon(widget.icon,
-                          color: AppColors.primaryCyan, size: 24),
+                      child: Icon(
+                        widget.icon,
+                        color: AppColors.primaryCyan,
+                        size: 24,
+                      ),
                     ),
                   ),
                 ),
                 Container(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
                   decoration: BoxDecoration(
                     color: isDark
                         ? AppColors.darkSurface
@@ -888,7 +899,9 @@ class _FeatureCardState extends State<_FeatureCard> {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.w800,
-                color: isDark ? AppColors.textMainDark : AppColors.textMainLight,
+                color: isDark
+                    ? AppColors.textMainDark
+                    : AppColors.textMainLight,
               ),
             ),
             const SizedBox(height: 10),
@@ -982,16 +995,16 @@ class _WorkflowStageCardState extends State<_WorkflowStageCard>
         decoration: BoxDecoration(
           color: _hovered
               ? (isDark
-                  ? AppColors.darkCard
-                  : widget.color.withValues(alpha: 0.04))
+                    ? AppColors.darkCard
+                    : widget.color.withValues(alpha: 0.04))
               : (isDark ? AppColors.darkCard : const Color(0xFFF8FAFC)),
           borderRadius: BorderRadius.circular(16),
           border: Border.all(
             color: _hovered
                 ? widget.color.withValues(alpha: 0.5)
                 : isDark
-                    ? AppColors.borderDark
-                    : AppColors.borderLight,
+                ? AppColors.borderDark
+                : AppColors.borderLight,
             width: _hovered ? 1.5 : 1.0,
           ),
           boxShadow: _hovered
@@ -1042,8 +1055,7 @@ class _WorkflowStageCardState extends State<_WorkflowStageCard>
             const SizedBox(height: 16),
             Text(
               widget.title,
-              style: const TextStyle(
-                  fontSize: 16, fontWeight: FontWeight.bold),
+              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 6),
             Text(
@@ -1100,8 +1112,8 @@ class _TestimonialCard extends StatelessWidget {
           Row(
             children: List.generate(
               rating,
-              (index) => const Icon(Icons.star,
-                  color: AppColors.accentGold, size: 18),
+              (index) =>
+                  const Icon(Icons.star, color: AppColors.accentGold, size: 18),
             ),
           ),
           const SizedBox(height: 16),
@@ -1115,8 +1127,7 @@ class _TestimonialCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 20),
-          Divider(
-              color: isDark ? AppColors.borderDark : AppColors.borderLight),
+          Divider(color: isDark ? AppColors.borderDark : AppColors.borderLight),
           const SizedBox(height: 12),
           Text(
             author,
