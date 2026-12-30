@@ -1,0 +1,478 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darzi | Editorial Contact &amp; Demo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#6E0E14',
+        'on-oxblood': '#FFFFFF',
+        'oxblood-deep': '#4A080C',
+        'on-oxblood-deep': '#FFFFFF',
+        'ivory': '#FAF8F2',
+        'on-ivory': '#1B1917',
+        'paper': '#F3EFE6',
+        'on-paper': '#1B1917',
+        'brass': '#C49562',
+        'on-brass': '#1A1205',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#271700',
+        'info': '#3B82F6',
+        'on-info': '#06142E',
+        'violet': '#8B5CF6',
+        'on-violet': '#12082E',
+        'light-primary': '#6E0E14',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#1B1917',
+        'light-surface-elevated': '#FFFFFF',
+        'light-on-surface-elevated': '#1B1917',
+        'light-surface-muted': '#F3EFE6',
+        'light-on-surface-muted': '#5E5850',
+        'light-outline': '#DDD6C9',
+        'dark-primary': '#E09196',
+        'dark-on-primary': '#2B0507',
+        'dark-surface': '#1B1917',
+        'dark-on-surface': '#FAF8F2',
+        'dark-surface-elevated': '#24211E',
+        'dark-on-surface-elevated': '#FAF8F2',
+        'dark-surface-muted': '#2C2824',
+        'dark-on-surface-muted': '#C9C2B6',
+        'dark-outline': '#3D3732',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F2;
+      --paper: #F3EFE6;
+      --oxblood: #6E0E14;
+      --oxblood-deep: #4A080C;
+      --ink: #1B1917;
+      --ink-muted: #5E5850;
+      --hairline: #DDD6C9;
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body { background-color: var(--ivory); color: var(--ink); }
+    .bg-ivory { background-color: var(--ivory); }
+    .bg-paper { background-color: var(--paper); }
+    .bg-oxblood { background-color: var(--oxblood); }
+    .bg-ink { background-color: var(--ink); }
+    .text-oxblood { color: var(--oxblood); }
+    .text-ink { color: var(--ink); }
+    .text-ink-muted { color: var(--ink-muted); }
+    .border-hairline { border-color: var(--hairline); }
+    .border-oxblood { border-color: var(--oxblood); }
+    .tape-ruler {
+      height: 22px;
+      background-color: var(--ivory);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-image:
+        repeating-linear-gradient(to right, rgba(27, 25, 23, 0.32) 0 1px, transparent 1px 16px),
+        repeating-linear-gradient(to right, rgba(110, 14, 20, 0.55) 0 1.5px, transparent 1.5px 80px);
+      background-size: 100% 10px, 100% 16px;
+      background-position: left bottom, left bottom;
+      background-repeat: no-repeat;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+
+  <!-- Full-Width Editorial Top Bar -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-hairline">
+    <nav aria-label="Primary Navigation" class="max-w-[1440px] mx-auto px-8 h-16 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-8">
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="flex items-center gap-2 shrink-0">
+          <span class="font-display text-[26px] font-semibold tracking-tight text-ink">
+            Darzi<span class="italic text-oxblood">OS</span>
+          </span>
+        </a>
+        <div class="hidden lg:flex items-center gap-6 text-[11px] font-semibold tracking-widest uppercase text-ink-muted">
+          <a href="../darzi-editorial-product/DarziEditorialProduct.html" class="hover:text-oxblood transition-colors whitespace-nowrap">Product</a>
+          <a href="../darzi-editorial-about/DarziEditorialAbout.html" class="hover:text-oxblood transition-colors whitespace-nowrap">About</a>
+          <a href="#concierge" class="hover:text-oxblood transition-colors whitespace-nowrap">Concierge</a>
+          <a href="#faq" class="hover:text-oxblood transition-colors whitespace-nowrap">FAQ</a>
+          <a href="#" class="text-oxblood font-semibold whitespace-nowrap">Contact</a>
+        </div>
+      </div>
+
+      <!-- Center Circular Oxblood Atelier Emblem -->
+      <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" aria-label="Darzi Atelier Home" class="w-9 h-9 rounded-full bg-oxblood text-white flex items-center justify-center shrink-0 shadow-sm hover:opacity-90 transition-opacity">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_cut</span>
+      </a>
+
+      <div class="flex items-center gap-5 shrink-0">
+        <span class="hidden sm:inline-block font-mono text-[11px] tracking-widest uppercase text-ink-muted">Mon–Sat · IST</span>
+        <a href="#demoForm" class="rounded-full bg-oxblood text-white px-5 py-2 text-[11px] font-semibold tracking-widest uppercase whitespace-nowrap hover:opacity-90 transition-opacity">
+          Book Demo →
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. Editorial Contact Hero -->
+    <section class="bg-paper border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 pt-10 pb-0">
+        <div class="grid grid-cols-12 border-t border-l border-r border-hairline bg-ivory">
+          <!-- Left Margin Column -->
+          <div class="col-span-12 lg:col-span-2 p-6 border-b lg:border-b-0 lg:border-r border-hairline flex flex-col justify-between gap-6">
+            <div class="space-y-1.5">
+              <div class="font-mono text-[11px] tracking-widest uppercase text-ink-muted">CONCIERGE</div>
+              <div class="flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-ink font-semibold">
+                <span>Walkthroughs</span>
+                <span class="w-2 h-2 rounded-full bg-oxblood"></span>
+              </div>
+            </div>
+            <div class="font-mono text-[11px] text-ink-muted leading-relaxed">
+              New Delhi · Mumbai<br>London · Dubai
+            </div>
+          </div>
+
+          <!-- Main Headline -->
+          <div class="col-span-12 lg:col-span-10 p-8 md:p-12 flex flex-col justify-between gap-8">
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood">Atelier Concierge · Private Walkthroughs</div>
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <h1 class="font-body text-[42px] sm:text-[56px] font-medium tracking-tight leading-none text-oxblood">
+                Schedule a <span class="font-display italic font-semibold">Tailored</span> Walkthrough
+              </h1>
+              <p class="text-[14px] text-ink-muted max-w-md leading-relaxed">
+                Meet with our deployment specialists for a live demonstration of offline SQLite speed, 80mm thermal dockets, and multi-karigar bench dispatch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tailor's Measuring-Tape Tick Ruler -->
+      <div class="tape-ruler w-full" aria-hidden="true"></div>
+    </section>
+
+    <!-- 2. Two-Column Split: Direct Concierge & Studio Left + Editorial Demo Form Right -->
+    <section id="concierge" class="bg-ivory border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16 grid grid-cols-12 gap-8 items-start">
+
+        <!-- Left: Direct Concierge + Connaught Place Studio -->
+        <div class="col-span-12 lg:col-span-5 space-y-6">
+          <div class="bg-paper border border-hairline p-7 space-y-4">
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">Direct Concierge</div>
+
+            <a href="mailto:concierge@darzi-os.in" class="flex items-center justify-between p-4 bg-ivory border border-hairline hover:border-oxblood transition-colors">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-paper border border-hairline flex items-center justify-center text-oxblood">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                </span>
+                <div>
+                  <div class="text-[13px] font-semibold">Email Concierge</div>
+                  <div class="font-mono text-[12px] text-ink-muted">concierge@darzi-os.in</div>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="tel:+911141082940" class="flex items-center justify-between p-4 bg-ivory border border-hairline hover:border-oxblood transition-colors">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-paper border border-hairline flex items-center justify-center text-oxblood">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                </span>
+                <div>
+                  <div class="text-[13px] font-semibold">Call Atelier Desk</div>
+                  <div class="font-mono text-[12px] text-ink-muted tabular-nums">+91 11 4108 2940</div>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="#demoForm" class="flex items-center justify-between p-4 bg-ivory border border-hairline hover:border-emerald-700 transition-colors">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-emerald-700/10 border border-emerald-700/30 flex items-center justify-center text-emerald-700">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                </span>
+                <div>
+                  <div class="text-[13px] font-semibold">WhatsApp Instant Chat</div>
+                  <div class="font-mono text-[12px] text-ink-muted">Avg. reply under 8 mins</div>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <div class="bg-paper border border-hairline p-7 space-y-5">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">Headquarters</div>
+                <h2 class="font-display text-[28px] font-semibold mt-1">Connaught Place Atelier Studio</h2>
+                <p class="text-[13px] text-ink-muted mt-1">Block B-14, Inner Circle, New Delhi 110001</p>
+              </div>
+              <span class="w-10 h-10 rounded-full bg-ivory border border-hairline flex items-center justify-center text-oxblood shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              </span>
+            </div>
+
+            <div class="p-6 bg-ivory border border-hairline text-center space-y-1.5">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-paper border border-hairline font-mono text-[11px] text-oxblood tabular-nums">
+                <span class="w-2 h-2 rounded-full bg-oxblood"></span>
+                28.6315° N, 77.2167° E
+              </span>
+              <div class="text-[12px] text-ink-muted">In-person hardware &amp; 80mm thermal printer trials</div>
+            </div>
+
+            <div class="pt-4 border-t border-hairline flex items-center justify-between text-[13px]">
+              <span class="text-ink-muted">Workshop Hours</span>
+              <span class="font-mono text-[12px] text-ink tabular-nums">Mon – Sat · 10:00 – 19:30 IST</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Editorial Demo Booking Form -->
+        <div class="col-span-12 lg:col-span-7 bg-paper border border-hairline p-8 md:p-10 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
+            <div>
+              <h2 class="font-display text-[32px] font-semibold">Book Your Atelier Demo</h2>
+              <p class="text-[13px] text-ink-muted mt-1">30-minute guided session tailored to your workshop’s garment workflow.</p>
+            </div>
+            <span class="font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">macOS · Win · Linux</span>
+          </div>
+
+          <form id="demoForm" class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Full Name</span>
+                <input type="text" required placeholder="Vikramaditya Rathore" class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/70 focus:border-oxblood focus:ring-0">
+              </label>
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Atelier Name</span>
+                <input type="text" required placeholder="Rathore Bespoke House" class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/70 focus:border-oxblood focus:ring-0">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Email</span>
+                <input type="email" required placeholder="master@rathorebespoke.in" class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/70 focus:border-oxblood focus:ring-0">
+              </label>
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Phone / WhatsApp</span>
+                <input type="tel" required placeholder="+91 98110 42100" class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/70 focus:border-oxblood focus:ring-0">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Workshop Scale</span>
+                <select class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink focus:border-oxblood focus:ring-0">
+                  <option>Boutique Studio (1–5 Karigars)</option>
+                  <option selected>Established House (6–25 Karigars)</option>
+                  <option>Multi-Branch Couture (25+ Karigars)</option>
+                </select>
+              </label>
+              <label class="block space-y-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Garment Specialty</span>
+                <select class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink focus:border-oxblood focus:ring-0">
+                  <option>Bespoke Menswear &amp; Bandhgalas</option>
+                  <option>Bridal Couture &amp; Lehengas</option>
+                  <option>Savile Row Suiting &amp; Shirts</option>
+                  <option>Full-Spectrum Luxury Atelier</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="block space-y-2">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-ink">Message</span>
+              <textarea rows="3" placeholder="Tell us about your current fitting-room setup, thermal printers, or data migration needs..." class="w-full bg-ivory border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/70 focus:border-oxblood focus:ring-0"></textarea>
+            </label>
+
+            <button type="submit" class="w-full rounded-full bg-oxblood text-white py-3.5 px-6 text-[13px] font-semibold hover:opacity-90 transition-opacity shadow-sm">
+              Request Demo Walkthrough →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Deployment & Hardware FAQ Accordion -->
+    <section id="faq" class="bg-paper border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16 space-y-8">
+        <div class="flex items-end justify-between border-b border-hairline pb-5">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood mb-1">Frequently Asked</div>
+            <h2 class="font-body text-[34px] font-medium tracking-tight text-ink">Deployment &amp; Hardware Questions</h2>
+          </div>
+          <span class="font-body text-[40px] font-light text-oxblood leading-none">/ 01</span>
+        </div>
+
+        <div class="divide-y divide-hairline bg-ivory border border-hairline px-8" id="faqList">
+          <div class="py-6">
+            <button type="button" class="faq-btn w-full flex items-center justify-between text-left gap-4" aria-expanded="true">
+              <span class="font-display text-[22px] font-semibold text-ink">Does Darzi work completely without internet in basement fitting rooms?</span>
+              <span class="material-symbols-outlined text-oxblood text-[20px] shrink-0" aria-hidden="true">remove</span>
+            </button>
+            <p class="faq-panel text-[14px] text-ink-muted mt-3 max-w-3xl leading-relaxed">
+              Yes. All client measurements, fabric stock, order ledgers, and 80mm thermal docket printing run natively on a local SQLite FFI database on your desktop. Encrypted delta sync runs silently whenever connectivity returns.
+            </p>
+          </div>
+
+          <div class="py-6">
+            <button type="button" class="faq-btn w-full flex items-center justify-between text-left gap-4" aria-expanded="false">
+              <span class="font-display text-[22px] font-semibold text-ink">Which 80mm ESC/POS thermal printers are supported?</span>
+              <span class="material-symbols-outlined text-ink-muted text-[20px] shrink-0" aria-hidden="true">add</span>
+            </button>
+            <p class="faq-panel hidden text-[14px] text-ink-muted mt-3 max-w-3xl leading-relaxed">
+              Darzi ships with driverless USB and LAN ESC/POS support for Epson TM-T88, Star TSP100, Rongta RP80, and standard 80mm workshop thermal printers on macOS, Windows, and Linux.
+            </p>
+          </div>
+
+          <div class="py-6">
+            <button type="button" class="faq-btn w-full flex items-center justify-between text-left gap-4" aria-expanded="false">
+              <span class="font-display text-[22px] font-semibold text-ink">Can we migrate existing Excel or paper measurement archives?</span>
+              <span class="material-symbols-outlined text-ink-muted text-[20px] shrink-0" aria-hidden="true">add</span>
+            </button>
+            <p class="faq-panel hidden text-[14px] text-ink-muted mt-3 max-w-3xl leading-relaxed">
+              Our onboarding concierge imports CSV/Excel client books and maps custom anatomical fields directly into your local vault during your setup session.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-ivory max-w-[1440px] mx-auto px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px] text-ink-muted">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-[20px] font-semibold text-ink">Darzi<span class="italic text-oxblood">OS</span></span>
+        <span>·</span>
+        <span>© 2026 Darzi Atelier Systems. Built for Master Tailors.</span>
+      </div>
+      <div class="flex items-center gap-6 font-mono text-[11px] uppercase tracking-widest">
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="hover:text-oxblood transition-colors">Home</a>
+        <a href="../darzi-editorial-product/DarziEditorialProduct.html" class="hover:text-oxblood transition-colors">Product</a>
+        <a href="../darzi-editorial-about/DarziEditorialAbout.html" class="hover:text-oxblood transition-colors">About</a>
+        <a href="#" class="text-oxblood font-semibold">Contact</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-6" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-ivory border border-hairline max-w-md w-full p-8 text-center space-y-5 shadow-2xl">
+      <div class="w-12 h-12 rounded-full bg-emerald-700/10 border border-emerald-700/30 text-emerald-700 flex items-center justify-center mx-auto">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check_circle</span>
+      </div>
+      <div class="space-y-2">
+        <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood tabular-nums font-semibold">Request #DZ-WALK-409</div>
+        <h3 id="modalTitle" class="font-display text-[28px] font-semibold">Walkthrough Request Received</h3>
+        <p class="text-[14px] text-ink-muted leading-relaxed">
+          Thank you. Our atelier specialist will reach out via WhatsApp and email within 2 business hours to confirm your preferred time slot.
+        </p>
+      </div>
+      <button type="button" id="closeModalBtn" class="w-full rounded-full bg-oxblood text-white py-3 text-[13px] font-semibold">
+        Return to Contact Page
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('demoForm');
+    const modal = document.getElementById('successModal');
+    const closeBtn = document.getElementById('closeModalBtn');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      modal.classList.remove('hidden');
+    });
+    closeBtn.addEventListener('click', () => modal.classList.add('hidden'));
+
+    document.querySelectorAll('.faq-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const panel = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isOpen = !panel.classList.contains('hidden');
+        panel.classList.toggle('hidden', isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        icon.textContent = isOpen ? 'add' : 'remove';
+      });
+    });
+  </script>
+
+
+</body></html>

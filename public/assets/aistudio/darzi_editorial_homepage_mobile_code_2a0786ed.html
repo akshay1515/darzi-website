@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darzi | Editorial Homepage (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#6E0E14',
+        'on-oxblood': '#FFFFFF',
+        'oxblood-deep': '#4A080C',
+        'on-oxblood-deep': '#FFFFFF',
+        'ivory': '#FAF8F2',
+        'on-ivory': '#1B1917',
+        'paper': '#F3EFE6',
+        'on-paper': '#1B1917',
+        'brass': '#C49562',
+        'on-brass': '#1A1205',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#271700',
+        'info': '#3B82F6',
+        'on-info': '#06142E',
+        'violet': '#8B5CF6',
+        'on-violet': '#12082E',
+        'light-primary': '#6E0E14',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#1B1917',
+        'light-surface-elevated': '#FFFFFF',
+        'light-on-surface-elevated': '#1B1917',
+        'light-surface-muted': '#F3EFE6',
+        'light-on-surface-muted': '#5E5850',
+        'light-outline': '#DDD6C9',
+        'dark-primary': '#E09196',
+        'dark-on-primary': '#2B0507',
+        'dark-surface': '#1B1917',
+        'dark-on-surface': '#FAF8F2',
+        'dark-surface-elevated': '#24211E',
+        'dark-on-surface-elevated': '#FAF8F2',
+        'dark-surface-muted': '#2C2824',
+        'dark-on-surface-muted': '#C9C2B6',
+        'dark-outline': '#3D3732',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F2;
+      --paper: #F3EFE6;
+      --oxblood: #6E0E14;
+      --ink: #1B1917;
+      --ink-muted: #5E5850;
+      --hairline: #DDD6C9;
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body { background-color: var(--ivory); color: var(--ink); }
+    .bg-ivory { background-color: var(--ivory); }
+    .bg-paper { background-color: var(--paper); }
+    .bg-oxblood { background-color: var(--oxblood); }
+    .bg-ink { background-color: var(--ink); }
+    .text-oxblood { color: var(--oxblood); }
+    .text-ink { color: var(--ink); }
+    .text-ink-muted { color: var(--ink-muted); }
+    .border-hairline { border-color: var(--hairline); }
+    .border-oxblood { border-color: var(--oxblood); }
+    .tape-ruler {
+      height: 18px;
+      background-color: var(--ivory);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-image:
+        repeating-linear-gradient(to right, rgba(27, 25, 23, 0.32) 0 1px, transparent 1px 14px),
+        repeating-linear-gradient(to right, rgba(110, 14, 20, 0.55) 0 1.5px, transparent 1.5px 70px);
+      background-size: 100% 8px, 100% 13px;
+      background-position: left bottom, left bottom;
+      background-repeat: no-repeat;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+
+  <!-- Compact Sticky Editorial Top Bar (56px max) -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-hairline">
+    <nav aria-label="Mobile Navigation" class="h-14 px-5 flex items-center justify-between">
+      <a href="#top" class="font-display text-[22px] font-semibold tracking-tight text-ink">
+        Darzi<span class="italic text-oxblood">OS</span>
+      </a>
+
+      <a href="#top" aria-label="Darzi Home" class="w-8 h-8 rounded-full bg-oxblood text-white flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_cut</span>
+      </a>
+
+      <button id="m-menu-btn" type="button" aria-label="Open menu" onclick="toggleMobileDrawer()" class="w-9 h-9 rounded-full border border-hairline bg-paper flex items-center justify-center text-ink">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Slide-down Menu Sheet -->
+  <div id="m-drawer" class="fixed top-14 inset-x-0 z-40 hidden bg-ivory border-b border-hairline p-5 space-y-3 shadow-lg">
+    <a href="#preview" onclick="toggleMobileDrawer()" class="block font-mono text-[12px] uppercase tracking-widest py-1.5 text-ink">Atelier Cards</a>
+    <a href="#workflow" onclick="toggleMobileDrawer()" class="block font-mono text-[12px] uppercase tracking-widest py-1.5 text-ink">5-Stage Workflow</a>
+    <a href="#pricing" onclick="toggleMobileDrawer()" class="block font-mono text-[12px] uppercase tracking-widest py-1.5 text-ink">Atelier Pricing</a>
+    <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="block text-center w-full rounded-full bg-oxblood text-white py-3 text-[12px] font-semibold tracking-widest uppercase mt-2">Book Atelier Demo →</a>
+  </div>
+
+  <main id="top">
+
+    <!-- Stacked Editorial Hero Above the Fold -->
+    <section class="bg-paper border-b border-hairline px-5 pt-7 pb-8 space-y-5">
+      <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-ink-muted">
+        <span>2026 · TailorFlow OS</span>
+        <span class="inline-flex items-center gap-1.5 text-oxblood font-semibold">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-700"></span>
+          0.04 ms Offline
+        </span>
+      </div>
+
+      <h1 class="font-body text-[44px] font-medium tracking-tight leading-none text-oxblood">
+        Darzi <span class="font-display italic font-semibold">Atelier</span>
+      </h1>
+
+      <p class="text-[14px] text-ink-muted leading-relaxed">
+        Measurement record keeping, artisan work assigning, GST billing, and 80mm thermal dockets unified in one offline desktop OS.
+      </p>
+
+      <div class="flex flex-col gap-2.5 pt-1">
+        <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="w-full text-center rounded-full bg-oxblood text-white py-3.5 text-[13px] font-semibold shadow-sm">
+          Book Walkthrough →
+        </a>
+        <a href="#preview" class="w-full text-center rounded-full border border-hairline bg-ivory py-3 text-[13px] font-medium text-ink">
+          Inspect Modules
+        </a>
+      </div>
+    </section>
+
+    <!-- Tailor's Measuring-Tape Tick Ruler -->
+    <div class="tape-ruler w-full" aria-hidden="true"></div>
+
+    <!-- Horizontally Scrollable Editorial Atelier Cards -->
+    <section id="preview" class="bg-ivory px-5 py-8 space-y-4 border-b border-hairline">
+      <div class="flex items-center justify-between">
+        <span class="font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">Atelier Operations</span>
+        <span class="font-mono text-[11px] text-ink-muted">Swipe →</span>
+      </div>
+
+      <div class="flex gap-3.5 overflow-x-auto no-scrollbar pb-1">
+        <article class="bg-paper border border-hairline p-4 min-w-[264px] shrink-0 space-y-2">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest">
+            <span class="text-oxblood font-semibold">01 · Measurements</span>
+            <span class="text-ink-muted">IN / CM</span>
+          </div>
+          <div class="font-display text-[20px] font-semibold text-ink">Vikramaditya R. · #DZ-2408</div>
+          <div class="font-mono text-[12px] tabular-nums text-ink-muted">Chest 40.5&#34; · Waist 34.0&#34;</div>
+          <div class="font-mono text-[11px] text-oxblood">Drop Right Shoulder · Erect Posture</div>
+        </article>
+
+        <article class="bg-ink text-white border border-hairline p-4 min-w-[264px] shrink-0 space-y-2">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest border-b border-white/15 pb-2">
+            <span>Order #DZ-2408</span>
+            <span class="text-amber-300">80mm ESC/POS</span>
+          </div>
+          <div class="font-mono text-[12px]">Bandhgala Jacket · Master Slip</div>
+          <div class="font-mono text-[11px] text-white/75">3.2m Wool Barathea · Midnight</div>
+        </article>
+
+        <article class="bg-paper border border-hairline p-4 min-w-[264px] shrink-0 space-y-2">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest">
+            <span class="text-emerald-700 font-semibold">03 · Work Assigned</span>
+            <span class="text-ink-muted">Karigar #04</span>
+          </div>
+          <div class="font-display text-[20px] font-semibold text-ink">Royal Barathea Coat</div>
+          <div class="font-mono text-[11px] text-ink-muted">Master Karim S. · Trial Ready</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2x2 Hairline Stats Grid -->
+    <section class="bg-paper px-5 py-8 border-b border-hairline">
+      <div class="grid grid-cols-2 border-t border-l border-hairline bg-ivory">
+        <div class="p-4 border-r border-b border-hairline">
+          <div class="font-mono text-[24px] font-semibold tabular-nums text-oxblood">120k+</div>
+          <div class="text-[11px] text-ink-muted mt-1">Measurements Logged</div>
+        </div>
+        <div class="p-4 border-r border-b border-hairline">
+          <div class="font-mono text-[24px] font-semibold tabular-nums text-ink">100%</div>
+          <div class="text-[11px] text-ink-muted mt-1">Offline Uptime</div>
+        </div>
+        <div class="p-4 border-r border-b border-hairline">
+          <div class="font-mono text-[24px] font-semibold tabular-nums text-oxblood">450+</div>
+          <div class="text-[11px] text-ink-muted mt-1">Active Ateliers</div>
+        </div>
+        <div class="p-4 border-r border-b border-hairline">
+          <div class="font-mono text-[24px] font-semibold tabular-nums text-emerald-700">0 ms</div>
+          <div class="text-[11px] text-ink-muted mt-1">Local Latency</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collapsible Workflow Accordion -->
+    <section id="workflow" class="bg-ivory px-5 py-8 space-y-4 border-b border-hairline">
+      <div class="flex items-end justify-between border-b border-hairline pb-3">
+        <h2 class="font-body text-[24px] font-medium tracking-tight text-oxblood">
+          workshop <span class="font-display italic">Workflow</span>
+        </h2>
+        <span class="font-body text-[28px] font-light text-oxblood leading-none">/ 01</span>
+      </div>
+
+      <div class="divide-y divide-hairline border border-hairline bg-paper">
+        <details open class="p-4">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display text-[19px] font-semibold">
+            <span><span class="font-mono text-[12px] text-oxblood mr-2">01</span>Client Intake</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="text-[13px] text-ink-muted mt-2 leading-relaxed">Log dual-unit measurements, posture notes, and fabric bolt reservation in under 90 seconds.</p>
+        </details>
+        <details class="p-4">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display text-[19px] font-semibold">
+            <span><span class="font-mono text-[12px] text-oxblood mr-2">02</span>Cutting Floor</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="text-[13px] text-ink-muted mt-2 leading-relaxed">Print 80mm thermal Master Cutter slips with QR job codes and exact meterage.</p>
+        </details>
+        <details class="p-4">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display text-[19px] font-semibold">
+            <span><span class="font-mono text-[12px] text-oxblood mr-2">03</span>Stitching Desk</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="text-[13px] text-ink-muted mt-2 leading-relaxed">Assign coat, trouser, and embroidery artisans with live bench capacity.</p>
+        </details>
+        <details class="p-4">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display text-[19px] font-semibold">
+            <span><span class="font-mono text-[12px] text-oxblood mr-2">04</span>Trial Ready</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="text-[13px] text-ink-muted mt-2 leading-relaxed">Capture basted fitting adjustments directly onto the client’s historical card.</p>
+        </details>
+        <details class="p-4">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display text-[19px] font-semibold">
+            <span><span class="font-mono text-[12px] text-emerald-700 mr-2">05</span>Delivered</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="text-[13px] text-ink-muted mt-2 leading-relaxed">Settle balance and lock the final pattern in the encrypted archive.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Compact Editorial Pricing Card -->
+    <section id="pricing" class="bg-paper px-5 py-8 border-b border-hairline">
+      <div class="bg-ivory border-2 border-oxblood p-6 space-y-4">
+        <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-widest">
+          <span class="text-oxblood font-semibold">Most Popular</span>
+          <span class="text-ink-muted">Up to 8 Artisans</span>
+        </div>
+        <h3 class="font-display text-[26px] font-semibold">Boutique Atelier</h3>
+        <div class="font-mono text-[30px] font-semibold tabular-nums text-oxblood">₹3,499<span class="text-[14px] font-body text-ink-muted">/mo</span></div>
+        <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="block text-center w-full rounded-full bg-oxblood text-white py-3 text-[13px] font-semibold">
+          Start Boutique Atelier
+        </a>
+      </div>
+    </section>
+
+    <footer class="bg-ivory px-5 py-6 text-[12px] text-ink-muted text-center">
+      © 2026 Darzi Atelier Systems · concierge@darzi-os.in
+    </footer>
+  </main>
+
+  <script>
+    function toggleMobileDrawer() {
+      document.getElementById('m-drawer').classList.toggle('hidden');
+    }
+  </script>
+
+
+</body></html>

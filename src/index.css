@@ -1,0 +1,585 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Editorial Typography */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Darzi Editorial Ivory & Oxblood Palette */
+  --color-ivory: #faf8f2;
+  --color-paper: #f3efe6;
+  --color-parchment: #fcfbf7;
+  --color-oxblood: #6e0e14;
+  --color-oxblood-deep: #4a080c;
+  --color-oxblood-soft: #9c2c33;
+  --color-ink: #1b1917;
+  --color-ink-warm: #241b17;
+  --color-ink-muted: #5e5850;
+  --color-hairline: #ddd6c9;
+  --color-brass: #c49562;
+
+  /* Semantic Indicators */
+  --color-accent-green: #15803d;
+  --color-accent-emerald: #047857;
+  --color-accent-amber: #b45309;
+  --color-accent-blue: #1d4ed8;
+  --color-accent-violet: #6d28d9;
+  --color-accent-red: #991b1b;
+
+  /* Optional Dark Surface Tokens (when theme toggle is used) */
+  --color-dark-surface: #1b1917;
+  --color-dark-elevated: #24211e;
+  --color-dark-muted: #2c2824;
+  --color-dark-hairline: #3d3732;
+  --color-dark-oxblood: #e09196;
+  --color-dark-ink: #faf8f2;
+  --color-dark-ink-muted: #c9c2b6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: var(--color-dark-surface);
+    color: var(--color-dark-ink);
+  }
+
+  ::selection {
+    background-color: var(--color-oxblood);
+    color: #ffffff;
+  }
+}
+
+/* Signature Editorial Tailor's Tape Ruler Divider */
+.tape-ruler {
+  height: 22px;
+  width: 100%;
+  background-color: #faf8f2;
+  border-top: 1px solid #ddd6c9;
+  border-bottom: 1px solid #ddd6c9;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #1b1917 0px,
+      #1b1917 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #6e0e14 0px,
+      #6e0e14 1.5px,
+      transparent 1.5px,
+      transparent 80px
+    );
+  background-size:
+    100% 9px,
+    100% 15px;
+  background-position:
+    0 100%,
+    0 100%;
+  background-repeat: repeat-x;
+}
+
+html.dark .tape-ruler {
+  background-color: #24211e;
+  border-top-color: #3d3732;
+  border-bottom-color: #3d3732;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #c9c2b6 0px,
+      #c9c2b6 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #e09196 0px,
+      #e09196 1.5px,
+      transparent 1.5px,
+      transparent 80px
+    );
+}
+
+/* Tactile Ring-Binder Elevation */
+.binder-shadow {
+  box-shadow:
+    0 24px 60px rgba(27, 25, 23, 0.08),
+    0 4px 14px rgba(27, 25, 23, 0.04);
+}
+
+/* Lined Ledger Paper for Measurement Note Card */
+.lined-paper {
+  background-color: #fcfbf7;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 27px,
+    rgba(221, 214, 201, 0.72) 27px,
+    rgba(221, 214, 201, 0.72) 28px
+  );
+  line-height: 28px;
+}
+
+/* Vertical / Subtle Hide Scrollbar for Mobile Carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Consistent Tabular Figures */
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean focus outline */
+:focus-visible {
+  outline: 2px solid #6e0e14;
+  outline-offset: 2px;
+}
+
+/* ================================================================
+   DARZI EDITORIAL MOTION SYSTEM
+   Inspired by tactile print lookbooks: oxblood curtain reveal,
+   mask-rise typography, mosaic unveil, and 3D ring-binder flips.
+   ================================================================ */
+
+:root {
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sheet: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 1. Oxblood Splash Preloader Curtain */
+.splash-curtain {
+  background: radial-gradient(ellipse at 50% 44%, #5c0c12 0%, #300408 52%, #140103 100%);
+  transform: translate3d(0, 0, 0);
+  transition: transform 900ms var(--ease-sheet), opacity 350ms ease;
+  will-change: transform;
+}
+
+.splash-curtain.is-exiting {
+  transform: translate3d(0, -102%, 0);
+  pointer-events: none;
+}
+
+.splash-wordmark-stroke {
+  fill: transparent;
+  stroke: rgba(250, 248, 242, 0.85);
+  stroke-width: 1.1px;
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  animation:
+    splash-stroke-draw 1.25s var(--ease-editorial) 0.1s forwards,
+    splash-fill-in 0.7s var(--ease-editorial) 0.85s forwards;
+}
+
+.splash-tagline {
+  opacity: 0;
+  transform: translate3d(0, 8px, 0);
+  animation: splash-tagline-in 0.65s var(--ease-editorial) 0.95s forwards;
+}
+
+.splash-progress-track {
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: splash-bar-sweep 1.85s var(--ease-editorial) 0.08s forwards;
+}
+
+@keyframes splash-stroke-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes splash-fill-in {
+  to {
+    fill: #faf8f2;
+    stroke: rgba(250, 248, 242, 0);
+  }
+}
+
+@keyframes splash-tagline-in {
+  to {
+    opacity: 0.78;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes splash-bar-sweep {
+  0% {
+    transform: scaleX(0);
+  }
+  70% {
+    transform: scaleX(0.86);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+/* 2. Hero Baseline Mask Reveal & Staggered Fade */
+.hero-mask {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.hero-mask-inner {
+  display: inline-block;
+  transform: translate3d(0, 108%, 0);
+  opacity: 0;
+  transition:
+    transform 860ms var(--ease-editorial),
+    opacity 540ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.hero-ready .hero-mask-inner {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.hero-fade {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    transform 760ms var(--ease-editorial),
+    opacity 640ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.hero-ready .hero-fade {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 3. Mosaic Tile Clip-Path Unveil */
+.mosaic-tile {
+  clip-path: inset(100% 0 0 0);
+  opacity: 0.15;
+  transition:
+    clip-path 920ms var(--ease-editorial),
+    opacity 520ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+  will-change: clip-path, opacity;
+}
+
+.hero-ready .mosaic-tile {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+}
+
+.mosaic-tile img {
+  transform: scale(1.07);
+  transition: transform 1100ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+}
+
+.hero-ready .mosaic-tile img {
+  transform: scale(1);
+}
+
+.hero-ready .mosaic-tile:hover img {
+  transform: scale(1.04);
+  transition-delay: 0ms;
+  transition-duration: 600ms;
+}
+
+/* 4. 3D Physical Ring-Binder Page Flip */
+.book-stage {
+  perspective: 2200px;
+  perspective-origin: 50% 50%;
+}
+
+.book-sheet-3d {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.book-flip-leaf {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  z-index: 30;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.book-flip-leaf.is-next {
+  animation: book-turn-next 780ms var(--ease-sheet) forwards;
+}
+
+.book-flip-leaf.is-prev {
+  animation: book-turn-prev 780ms var(--ease-sheet) forwards;
+}
+
+.book-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.book-flip-face-back {
+  transform: rotateY(180deg);
+}
+
+.book-flip-shadow-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(27, 25, 23, 0.24) 0%,
+    rgba(27, 25, 23, 0.08) 18%,
+    rgba(255, 255, 255, 0.14) 55%,
+    rgba(27, 25, 23, 0.04) 100%
+  );
+  animation: book-shadow-fade 780ms var(--ease-sheet) forwards;
+}
+
+.book-plate-enter {
+  animation: book-plate-in 620ms var(--ease-editorial) both;
+}
+
+@keyframes book-turn-next {
+  0% {
+    transform: rotateY(0deg);
+    box-shadow: -4px 0 18px rgba(27, 25, 23, 0.08);
+  }
+  45% {
+    box-shadow: -18px 8px 42px rgba(27, 25, 23, 0.26);
+  }
+  100% {
+    transform: rotateY(-180deg);
+    box-shadow: 0 0 0 rgba(27, 25, 23, 0);
+  }
+}
+
+@keyframes book-turn-prev {
+  0% {
+    transform: rotateY(-180deg);
+    box-shadow: 18px 8px 42px rgba(27, 25, 23, 0.24);
+  }
+  55% {
+    box-shadow: -12px 6px 32px rgba(27, 25, 23, 0.2);
+  }
+  100% {
+    transform: rotateY(0deg);
+    box-shadow: 0 0 0 rgba(27, 25, 23, 0);
+  }
+}
+
+@keyframes book-shadow-fade {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes book-plate-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Realistic brushed metal binder ring */
+.binder-ring {
+  background: linear-gradient(
+    90deg,
+    #8f8980 0%,
+    #f7f4ed 28%,
+    #cfc9be 56%,
+    #7f7970 84%,
+    #e8e2d7 100%
+  );
+  box-shadow:
+    0 2px 4px rgba(27, 25, 23, 0.35),
+    inset 0 1px 1px rgba(255, 255, 255, 0.7);
+}
+
+.binder-hole {
+  background: radial-gradient(circle at 40% 35%, #2f2a25 0%, #5c544b 65%, #b5ada0 100%);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+/* 5. Scroll-Triggered Editorial Section Reveals */
+.editorial-reveal {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition:
+    opacity 580ms var(--ease-editorial),
+    transform 640ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.editorial-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.editorial-reveal-mask {
+  overflow: hidden;
+}
+
+.editorial-reveal-mask > .editorial-reveal-mask-inner {
+  transform: translate3d(0, 105%, 0);
+  opacity: 0;
+  transition:
+    transform 680ms var(--ease-editorial),
+    opacity 460ms var(--ease-editorial);
+  transition-delay: var(--delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.editorial-reveal-mask.is-visible > .editorial-reveal-mask-inner {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.editorial-reveal-dot {
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 520ms cubic-bezier(0.34, 1.56, 0.64, 1) 240ms;
+}
+
+.editorial-reveal-dot.is-visible {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* 6. Smooth CSS Grid Accordion */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 400ms var(--ease-editorial),
+    opacity 320ms var(--ease-editorial);
+}
+
+.accordion-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+/* 7. Route Transition Crossfade */
+.page-enter {
+  animation: page-fade-rise 520ms var(--ease-editorial) both;
+}
+
+@keyframes page-fade-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* 8. Button Arrow Micro-Interaction */
+.btn-arrow-slide svg:last-child {
+  transition: transform 280ms var(--ease-editorial);
+}
+
+.btn-arrow-slide:hover svg:last-child {
+  transform: translate3d(4px, 0, 0);
+}
+
+/* 9. Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  .splash-curtain {
+    display: none !important;
+  }
+
+  .hero-mask-inner,
+  .hero-fade,
+  .mosaic-tile,
+  .mosaic-tile img,
+  .editorial-reveal,
+  .editorial-reveal-mask > .editorial-reveal-mask-inner,
+  .editorial-reveal-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .page-enter,
+  .book-flip-leaf,
+  .book-plate-enter {
+    animation: none !important;
+  }
+
+  .accordion-panel {
+    transition: none !important;
+  }
+}
+

@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darzi | Editorial Product &amp; Specs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#6E0E14',
+        'on-oxblood': '#FFFFFF',
+        'oxblood-deep': '#4A080C',
+        'on-oxblood-deep': '#FFFFFF',
+        'ivory': '#FAF8F2',
+        'on-ivory': '#1B1917',
+        'paper': '#F3EFE6',
+        'on-paper': '#1B1917',
+        'brass': '#C49562',
+        'on-brass': '#1A1205',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#271700',
+        'info': '#3B82F6',
+        'on-info': '#06142E',
+        'violet': '#8B5CF6',
+        'on-violet': '#12082E',
+        'light-primary': '#6E0E14',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#1B1917',
+        'light-surface-elevated': '#FFFFFF',
+        'light-on-surface-elevated': '#1B1917',
+        'light-surface-muted': '#F3EFE6',
+        'light-on-surface-muted': '#5E5850',
+        'light-outline': '#DDD6C9',
+        'dark-primary': '#E09196',
+        'dark-on-primary': '#2B0507',
+        'dark-surface': '#1B1917',
+        'dark-on-surface': '#FAF8F2',
+        'dark-surface-elevated': '#24211E',
+        'dark-on-surface-elevated': '#FAF8F2',
+        'dark-surface-muted': '#2C2824',
+        'dark-on-surface-muted': '#C9C2B6',
+        'dark-outline': '#3D3732',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F2;
+      --paper: #F3EFE6;
+      --oxblood: #6E0E14;
+      --oxblood-deep: #4A080C;
+      --ink: #1B1917;
+      --ink-muted: #5E5850;
+      --hairline: #DDD6C9;
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body { background-color: var(--ivory); color: var(--ink); }
+    .bg-ivory { background-color: var(--ivory); }
+    .bg-paper { background-color: var(--paper); }
+    .bg-oxblood { background-color: var(--oxblood); }
+    .bg-ink { background-color: var(--ink); }
+    .text-oxblood { color: var(--oxblood); }
+    .text-ink { color: var(--ink); }
+    .text-ink-muted { color: var(--ink-muted); }
+    .border-hairline { border-color: var(--hairline); }
+    .border-oxblood { border-color: var(--oxblood); }
+    .tape-ruler {
+      height: 22px;
+      background-color: var(--ivory);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-image:
+        repeating-linear-gradient(to right, rgba(27, 25, 23, 0.32) 0 1px, transparent 1px 16px),
+        repeating-linear-gradient(to right, rgba(110, 14, 20, 0.55) 0 1.5px, transparent 1.5px 80px);
+      background-size: 100% 10px, 100% 16px;
+      background-position: left bottom, left bottom;
+      background-repeat: no-repeat;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+
+  <!-- Full-Width Editorial Top Bar -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-hairline">
+    <nav aria-label="Primary Navigation" class="max-w-[1440px] mx-auto px-8 h-16 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-8">
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="flex items-center gap-2 shrink-0">
+          <span class="font-display text-[26px] font-semibold tracking-tight text-ink">
+            Darzi<span class="italic text-oxblood">OS</span>
+          </span>
+        </a>
+        <div class="hidden lg:flex items-center gap-6 text-[11px] font-semibold tracking-widest uppercase text-ink-muted">
+          <a href="#" class="text-oxblood font-semibold whitespace-nowrap">Product</a>
+          <a href="#modules" class="hover:text-oxblood transition-colors whitespace-nowrap">Modules</a>
+          <a href="#specs" class="hover:text-oxblood transition-colors whitespace-nowrap">Specs</a>
+          <a href="#pricing" class="hover:text-oxblood transition-colors whitespace-nowrap">Pricing</a>
+          <a href="../darzi-editorial-about/DarziEditorialAbout.html" class="hover:text-oxblood transition-colors whitespace-nowrap">About</a>
+          <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="hover:text-oxblood transition-colors whitespace-nowrap">Contact</a>
+        </div>
+      </div>
+
+      <!-- Center Circular Oxblood Atelier Emblem -->
+      <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" aria-label="Darzi Atelier Home" class="w-9 h-9 rounded-full bg-oxblood text-white flex items-center justify-center shrink-0 shadow-sm hover:opacity-90 transition-opacity">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_cut</span>
+      </a>
+
+      <div class="flex items-center gap-5 shrink-0">
+        <a href="#specs" class="hidden sm:inline-block text-[11px] font-semibold tracking-widest uppercase text-ink-muted hover:text-oxblood transition-colors whitespace-nowrap">Architecture v4.2</a>
+        <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="rounded-full bg-oxblood text-white px-5 py-2 text-[11px] font-semibold tracking-widest uppercase whitespace-nowrap hover:opacity-90 transition-opacity">
+          Book Demo →
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. Editorial Product Hero -->
+    <section class="bg-paper border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 pt-10 pb-0">
+        <div class="grid grid-cols-12 border-t border-l border-r border-hairline bg-ivory">
+          <!-- Left Margin Column -->
+          <div class="col-span-12 lg:col-span-2 p-6 border-b lg:border-b-0 lg:border-r border-hairline flex flex-col justify-between gap-6">
+            <div class="space-y-1.5">
+              <div class="font-mono text-[11px] tracking-widest uppercase text-ink-muted">ARCHITECTURE</div>
+              <div class="flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-ink font-semibold">
+                <span>TailorFlow v4.2</span>
+                <span class="w-2 h-2 rounded-full bg-oxblood"></span>
+              </div>
+            </div>
+            <div class="font-mono text-[11px] text-ink-muted leading-relaxed">
+              SQLite 3.46 WAL<br>AES-256 SQLCipher
+            </div>
+          </div>
+
+          <!-- Main Product Headline -->
+          <div class="col-span-12 lg:col-span-10 p-8 md:p-12 flex flex-col justify-between gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+              <div class="md:col-span-6">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-paper border border-hairline font-mono text-[11px] text-oxblood">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-700"></span>
+                  Native Desktop Binary · Zero Browser Lag
+                </span>
+              </div>
+              <p class="md:col-span-6 font-body text-[14px] md:text-[15px] font-semibold tracking-wider uppercase text-oxblood leading-snug">
+                BUILT LIKE PRECISION HARDWARE FOR THE CUTTING FLOOR.
+              </p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <h1 class="font-body text-[44px] sm:text-[58px] lg:text-[68px] font-medium tracking-tight leading-none text-oxblood">
+                Precision <span class="font-display italic font-semibold">Architecture</span>
+              </h1>
+              <p class="text-[14px] text-ink-muted max-w-md leading-relaxed">
+                An embedded SQLite FFI core, driverless ESC/POS thermal printing, and vector stitch visualization—compiled natively for macOS, Windows, and Linux.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tailor's Measuring-Tape Tick Ruler -->
+      <div class="tape-ruler w-full" aria-hidden="true"></div>
+    </section>
+
+    <!-- 2. Architectural Highlights (/01 2x2 Hairline Grid) -->
+    <section class="bg-ivory border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16">
+        <div class="grid grid-cols-12 items-end pb-10 border-b border-hairline gap-6">
+          <div class="col-span-12 md:col-span-8">
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood mb-2">Core Systems</div>
+            <h2 class="font-body text-[38px] md:text-[48px] font-medium tracking-tight leading-tight text-oxblood">
+              engineering — <span class="font-display italic">Foundations</span>
+            </h2>
+          </div>
+          <div class="col-span-12 md:col-span-4 flex items-baseline justify-start md:justify-end gap-3">
+            <span class="font-body text-[48px] font-light text-oxblood leading-none">/ 01</span>
+            <span class="font-mono text-[12px] text-ink-muted">4 SUBSYSTEMS</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 relative border-b border-hairline">
+          <div class="hidden md:flex w-4 h-4 rounded-full bg-oxblood absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 shadow" aria-hidden="true"></div>
+
+          <article class="p-8 md:p-10 border-b md:border-r border-hairline space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display text-[28px] font-semibold text-ink">Offline SQLite FFI</h3>
+              <span class="font-mono text-[11px] text-emerald-700 font-semibold uppercase tracking-widest">0.04 ms writes</span>
+            </div>
+            <p class="text-[14px] text-ink-muted leading-relaxed">
+              Direct C-level SQLite FFI bindings bypass browser IndexedDB limits, guaranteeing instant measurement commits even with 100,000+ archived client dossiers.
+            </p>
+          </article>
+
+          <article class="p-8 md:p-10 border-b border-hairline space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display text-[28px] font-semibold text-ink">Background Delta Sync</h3>
+              <span class="font-mono text-[11px] text-oxblood font-semibold uppercase tracking-widest">Outbox Queue</span>
+            </div>
+            <p class="text-[14px] text-ink-muted leading-relaxed">
+              Cryptographic delta packets reconcile fitting room terminals automatically whenever connectivity returns, with zero blocking spinners.
+            </p>
+          </article>
+
+          <article class="p-8 md:p-10 border-b md:border-b-0 md:border-r border-hairline space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display text-[28px] font-semibold text-ink">ESC/POS Thermal Printing</h3>
+              <span class="font-mono text-[11px] text-oxblood font-semibold uppercase tracking-widest">80mm USB / LAN</span>
+            </div>
+            <p class="text-[14px] text-ink-muted leading-relaxed">
+              Zero-driver raw byte streams print bilingual English &amp; Devanagari cutting dockets in under 400ms across Epson, Star, and Rongta workshop printers.
+            </p>
+          </article>
+
+          <article class="p-8 md:p-10 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display text-[28px] font-semibold text-ink">Vector Stitch Canvas</h3>
+              <span class="font-mono text-[11px] text-oxblood font-semibold uppercase tracking-widest">60 FPS SVG</span>
+            </div>
+            <p class="text-[14px] text-ink-muted leading-relaxed">
+              Live seam-allowance and posture-drift overlays help master cutters verify drape geometry before the first chalk mark.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Six Integrated Atelier Modules (Interactive Editorial Dossier) -->
+    <section id="modules" class="bg-paper border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16 space-y-10">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood mb-2">Interactive Inspection</div>
+            <h2 class="font-body text-[36px] md:text-[44px] font-medium tracking-tight text-ink">
+              Six Integrated <span class="font-display italic text-oxblood">Atelier Modules</span>
+            </h2>
+          </div>
+
+          <div role="tablist" aria-label="Product Modules" class="rounded-full border border-hairline bg-ivory p-1.5 inline-flex flex-wrap gap-1">
+            <button type="button" onclick="setProdTab(&#39;intake&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider bg-oxblood text-white" data-tab="intake">Client Intake</button>
+            <button type="button" onclick="setProdTab(&#39;orders&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood" data-tab="orders">Orders</button>
+            <button type="button" onclick="setProdTab(&#39;assign&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood" data-tab="assign">Assign Work</button>
+            <button type="button" onclick="setProdTab(&#39;vault&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood" data-tab="vault">Fabric Vault</button>
+            <button type="button" onclick="setProdTab(&#39;financials&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood" data-tab="financials">Financials</button>
+            <button type="button" onclick="setProdTab(&#39;master&#39;)" class="p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood" data-tab="master">Master Data</button>
+          </div>
+        </div>
+
+        <div id="prod-preview" class="bg-ivory border border-hairline p-8 md:p-10 grid grid-cols-12 gap-8 items-center">
+          <div class="col-span-12 lg:col-span-5 space-y-4">
+            <div id="prod-kicker" class="font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">MODULE 01 · CLIENT INTAKE</div>
+            <h3 id="prod-title" class="font-display text-[32px] font-semibold leading-tight text-ink">Anatomical Dossier &amp; Posture Capture</h3>
+            <p id="prod-desc" class="text-[14px] text-ink-muted leading-relaxed">
+              Record 28 anatomical points in Inches or CM, flag shoulder slope and posture stance, and attach fitting photos offline.
+            </p>
+          </div>
+
+          <div class="col-span-12 lg:col-span-7 bg-paper border border-hairline p-6 grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono tabular-nums">
+            <div class="p-4 bg-ivory border border-hairline">
+              <div id="m-lbl-1" class="text-ink-muted text-[11px] uppercase tracking-wider">CHEST</div>
+              <div id="m-val-1" class="text-[24px] font-semibold text-oxblood mt-1">40.50 in</div>
+            </div>
+            <div class="p-4 bg-ivory border border-hairline">
+              <div id="m-lbl-2" class="text-ink-muted text-[11px] uppercase tracking-wider">WAIST</div>
+              <div id="m-val-2" class="text-[24px] font-semibold text-ink mt-1">34.00 in</div>
+            </div>
+            <div class="p-4 bg-ivory border border-hairline">
+              <div id="m-lbl-3" class="text-ink-muted text-[11px] uppercase tracking-wider">SHOULDER</div>
+              <div id="m-val-3" class="text-[24px] font-semibold text-ink mt-1">18.25 in</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Specifications (/02 Editorial Table) -->
+    <section id="specs" class="bg-ivory border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16 space-y-8">
+        <div class="flex items-end justify-between border-b border-hairline pb-6">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood mb-1">Hardware &amp; Runtime</div>
+            <h2 class="font-body text-[36px] font-medium tracking-tight text-ink">Technical Specifications</h2>
+          </div>
+          <span class="font-body text-[42px] font-light text-oxblood leading-none">/ 02</span>
+        </div>
+
+        <div class="border border-hairline bg-ivory">
+          <table class="w-full text-left border-collapse">
+            <tbody class="divide-y divide-hairline text-[14px]">
+              <tr>
+                <th class="py-4 px-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted w-1/3 bg-paper">Local Storage Engine</th>
+                <td class="py-4 px-6 font-mono text-[13px] text-ink">SQLite 3.46 WAL Mode + AES-256 SQLCipher</td>
+              </tr>
+              <tr>
+                <th class="py-4 px-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted bg-paper">Supported Platforms</th>
+                <td class="py-4 px-6 font-mono text-[13px] text-ink">macOS 13+ (Apple Silicon/Intel) · Windows 10/11 · Ubuntu 22.04+</td>
+              </tr>
+              <tr>
+                <th class="py-4 px-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted bg-paper">Thermal Printer Protocol</th>
+                <td class="py-4 px-6 font-mono text-[13px] text-ink">Native ESC/POS (58mm &amp; 80mm) via USB, Serial, or LAN TCP/9100</td>
+              </tr>
+              <tr>
+                <th class="py-4 px-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted bg-paper">Write Latency</th>
+                <td class="py-4 px-6 font-mono text-[13px] text-emerald-700 font-semibold">&lt; 0.05 ms local commit · 0 ms network dependency</td>
+              </tr>
+              <tr>
+                <th class="py-4 px-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted bg-paper">Data Portability</th>
+                <td class="py-4 px-6 font-mono text-[13px] text-ink">1-Click JSON, CSV, and raw SQLite snapshot export</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Transparent Atelier Licensing -->
+    <section id="pricing" class="bg-paper border-b border-hairline">
+      <div class="max-w-[1440px] mx-auto px-8 py-16 space-y-10">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-oxblood mb-2">Sovereign Licensing</div>
+            <h2 class="font-body text-[36px] font-medium tracking-tight text-ink">Transparent Atelier Licensing</h2>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <div class="rounded-full border border-hairline bg-ivory p-1 inline-flex items-center">
+              <button type="button" id="p-monthly" onclick="setPBilling(&#39;monthly&#39;)" class="rounded-full px-4 py-1.5 text-[12px] font-medium bg-oxblood text-white">Monthly</button>
+              <button type="button" id="p-yearly" onclick="setPBilling(&#39;yearly&#39;)" class="rounded-full px-4 py-1.5 text-[12px] font-medium text-ink-muted">Yearly (2 Months Free)</button>
+            </div>
+            <div class="rounded-full border border-hairline bg-ivory p-1 inline-flex items-center">
+              <button type="button" id="p-inr" onclick="setPCurr(&#39;INR&#39;)" class="rounded-full px-3.5 py-1.5 font-mono text-[12px] bg-oxblood text-white">INR ₹</button>
+              <button type="button" id="p-usd" onclick="setPCurr(&#39;USD&#39;)" class="rounded-full px-3.5 py-1.5 font-mono text-[12px] text-ink-muted">USD $</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="bg-ivory border border-hairline p-8 flex flex-col justify-between gap-6">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-widest text-ink-muted">1 Workstation</div>
+              <h3 class="font-display text-[28px] font-semibold mt-1">Artisan Solo</h3>
+              <div id="pp-1" class="font-mono text-[32px] font-semibold tabular-nums mt-3">₹1,499<span class="text-[14px] font-body text-ink-muted">/mo</span></div>
+            </div>
+            <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="w-full text-center rounded-full border border-hairline py-3 text-[13px] font-medium hover:border-oxblood transition-colors">Choose Artisan Solo</a>
+          </article>
+
+          <article class="bg-ivory border-2 border-oxblood p-8 flex flex-col justify-between gap-6 shadow-sm">
+            <div>
+              <div class="flex justify-between items-center font-mono text-[11px] uppercase tracking-widest text-oxblood">
+                <span>Up to 8 Artisans</span>
+                <span>Most Popular</span>
+              </div>
+              <h3 class="font-display text-[28px] font-semibold mt-1">Boutique Atelier</h3>
+              <div id="pp-2" class="font-mono text-[32px] font-semibold tabular-nums text-oxblood mt-3">₹3,499<span class="text-[14px] font-body text-ink-muted">/mo</span></div>
+            </div>
+            <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="w-full text-center rounded-full bg-oxblood text-white py-3 text-[13px] font-medium hover:opacity-90 transition-opacity">Start Boutique Atelier</a>
+          </article>
+
+          <article class="bg-ivory border border-hairline p-8 flex flex-col justify-between gap-6">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-widest text-ink-muted">Multi-Branch</div>
+              <h3 class="font-display text-[28px] font-semibold mt-1">Haute Couture House</h3>
+              <div id="pp-3" class="font-mono text-[32px] font-semibold tabular-nums mt-3">₹8,999<span class="text-[14px] font-body text-ink-muted">/mo</span></div>
+            </div>
+            <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="w-full text-center rounded-full border border-hairline py-3 text-[13px] font-medium hover:border-oxblood transition-colors">Contact Couture Desk</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-ivory max-w-[1440px] mx-auto px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px] text-ink-muted">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-[20px] font-semibold text-ink">Darzi<span class="italic text-oxblood">OS</span></span>
+        <span>·</span>
+        <span>© 2026 Darzi Atelier Systems. Built for Master Tailors.</span>
+      </div>
+      <div class="flex items-center gap-6 font-mono text-[11px] uppercase tracking-widest">
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="hover:text-oxblood transition-colors">Home</a>
+        <a href="#" class="text-oxblood font-semibold">Product</a>
+        <a href="../darzi-editorial-about/DarziEditorialAbout.html" class="hover:text-oxblood transition-colors">About</a>
+        <a href="../darzi-editorial-contact/DarziEditorialContact.html" class="hover:text-oxblood transition-colors">Contact</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const modData = {
+      intake: ['MODULE 01 · CLIENT INTAKE', 'Anatomical Dossier & Posture Capture', 'Record 28 anatomical points in Inches or CM, flag shoulder slope and posture stance, and attach fitting photos offline.', ['CHEST', '40.50 in'], ['WAIST', '34.00 in'], ['SHOULDER', '18.25 in']],
+      orders: ['MODULE 02 · ORDERS', 'Bespoke Order & Trial Scheduling', 'Track multi-garment commissions from initial booking through basted trial and final delivery.', ['ACTIVE JOBS', '24 Orders'], ['TRIAL READY', '07 Coats'], ['DUE TODAY', '03 Suits']],
+      assign: ['MODULE 03 · ASSIGN WORK', 'Artisan Bench Dispatch', 'Route coat, trouser, and zardozi embroidery work to specialist karigars with piece-rate logs.', ['COAT BENCH', 'Karim S.'], ['TROUSER', 'Irfan A.'], ['ZARDOZI', 'Meena D.']],
+      vault: ['MODULE 04 · FABRIC VAULT', 'Mill Bolt & Shrinkage Ledger', 'Track remaining meterage across Scabal, Holland & Sherry, and handloom silk bolts.', ['SCABAL 150S', '18.4 m'], ['RAW TUSSAR', '12.0 m'], ['SHRINKAGE', '2.5% Auto']],
+      financials: ['MODULE 05 · FINANCIALS', 'GST Billing & Advance Ledgers', 'Issue offline-ready client invoices, track fitting advances, and reconcile artisan payouts.', ['INVOICE', '#INV-842'], ['ADVANCE', '₹35,000'], ['BALANCE', '₹33,500']],
+      master: ['MODULE 06 · MASTER DATA', 'Garment Templates & Thermal Layouts', 'Customize 80mm ESC/POS docket fields, bilingual labels, and atelier measurement presets.', ['DOCKET', '80mm ESC'], ['LANGUAGES', 'EN / हिन्दी'], ['PRINT LATENCY', '380 ms']]
+    };
+    function setProdTab(k) {
+      document.querySelectorAll('.p-tab').forEach(b => {
+        const a = b.dataset.tab === k;
+        b.className = a
+          ? 'p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider bg-oxblood text-white'
+          : 'p-tab rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted hover:text-oxblood';
+      });
+      const d = modData[k];
+      document.getElementById('prod-kicker').textContent = d[0];
+      document.getElementById('prod-title').textContent = d[1];
+      document.getElementById('prod-desc').textContent = d[2];
+      document.getElementById('m-lbl-1').textContent = d[3][0];
+      document.getElementById('m-val-1').textContent = d[3][1];
+      document.getElementById('m-lbl-2').textContent = d[4][0];
+      document.getElementById('m-val-2').textContent = d[4][1];
+      document.getElementById('m-lbl-3').textContent = d[5][0];
+      document.getElementById('m-val-3').textContent = d[5][1];
+    }
+    let pb = 'monthly', pc = 'INR';
+    const pm = { INR: { monthly: ['₹1,499', '₹3,499', '₹8,999', '/mo'], yearly: ['₹14,990', '₹34,990', '₹89,990', '/yr'] }, USD: { monthly: ['$19', '$45', '$109', '/mo'], yearly: ['$190', '$450', '$1,090', '/yr'] } };
+    function renderP() {
+      const v = pm[pc][pb];
+      ['pp-1', 'pp-2', 'pp-3'].forEach((id, i) => {
+        document.getElementById(id).innerHTML = `${v[i]}<span class="text-[14px] font-body text-ink-muted">${v[3]}</span>`;
+      });
+      document.getElementById('p-monthly').className = pb === 'monthly' ? 'rounded-full px-4 py-1.5 text-[12px] font-medium bg-oxblood text-white' : 'rounded-full px-4 py-1.5 text-[12px] font-medium text-ink-muted';
+      document.getElementById('p-yearly').className = pb === 'yearly' ? 'rounded-full px-4 py-1.5 text-[12px] font-medium bg-oxblood text-white' : 'rounded-full px-4 py-1.5 text-[12px] font-medium text-ink-muted';
+      document.getElementById('p-inr').className = pc === 'INR' ? 'rounded-full px-3.5 py-1.5 font-mono text-[12px] bg-oxblood text-white' : 'rounded-full px-3.5 py-1.5 font-mono text-[12px] text-ink-muted';
+      document.getElementById('p-usd').className = pc === 'USD' ? 'rounded-full px-3.5 py-1.5 font-mono text-[12px] bg-oxblood text-white' : 'rounded-full px-3.5 py-1.5 font-mono text-[12px] text-ink-muted';
+    }
+    function setPBilling(m) { pb = m; renderP(); }
+    function setPCurr(c) { pc = c; renderP(); }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "Darzi | Bespoke Atelier & Tailor Shop Management Platform",
+  "description": "Darzi (TailorFlow CMS) is an offline-first, high-precision atelier and tailor shop management system designed for bespoke sartorial houses, boutique tailor studios, and master artisans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

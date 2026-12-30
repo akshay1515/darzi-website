@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darzi | Editorial Admin Login</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#6E0E14',
+        'on-oxblood': '#FFFFFF',
+        'oxblood-deep': '#4A080C',
+        'on-oxblood-deep': '#FFFFFF',
+        'ivory': '#FAF8F2',
+        'on-ivory': '#1B1917',
+        'paper': '#F3EFE6',
+        'on-paper': '#1B1917',
+        'brass': '#C49562',
+        'on-brass': '#1A1205',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#271700',
+        'info': '#3B82F6',
+        'on-info': '#06142E',
+        'violet': '#8B5CF6',
+        'on-violet': '#12082E',
+        'light-primary': '#6E0E14',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#1B1917',
+        'light-surface-elevated': '#FFFFFF',
+        'light-on-surface-elevated': '#1B1917',
+        'light-surface-muted': '#F3EFE6',
+        'light-on-surface-muted': '#5E5850',
+        'light-outline': '#DDD6C9',
+        'dark-primary': '#E09196',
+        'dark-on-primary': '#2B0507',
+        'dark-surface': '#1B1917',
+        'dark-on-surface': '#FAF8F2',
+        'dark-surface-elevated': '#24211E',
+        'dark-on-surface-elevated': '#FAF8F2',
+        'dark-surface-muted': '#2C2824',
+        'dark-on-surface-muted': '#C9C2B6',
+        'dark-outline': '#3D3732',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F2;
+      --paper: #F3EFE6;
+      --oxblood: #6E0E14;
+      --oxblood-deep: #4A080C;
+      --ink: #1B1917;
+      --ink-muted: #5E5850;
+      --hairline: #DDD6C9;
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body { background-color: var(--paper); color: var(--ink); }
+    .bg-ivory { background-color: var(--ivory); }
+    .bg-paper { background-color: var(--paper); }
+    .bg-oxblood { background-color: var(--oxblood); }
+    .bg-ink { background-color: var(--ink); }
+    .text-oxblood { color: var(--oxblood); }
+    .text-ink { color: var(--ink); }
+    .text-ink-muted { color: var(--ink-muted); }
+    .border-hairline { border-color: var(--hairline); }
+    .border-oxblood { border-color: var(--oxblood); }
+    .tape-ruler {
+      height: 22px;
+      background-color: var(--ivory);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-image:
+        repeating-linear-gradient(to right, rgba(27, 25, 23, 0.32) 0 1px, transparent 1px 16px),
+        repeating-linear-gradient(to right, rgba(110, 14, 20, 0.55) 0 1.5px, transparent 1.5px 80px);
+      background-size: 100% 10px, 100% 16px;
+      background-position: left bottom, left bottom;
+      background-repeat: no-repeat;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="font-body antialiased min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Minimal Editorial Top Bar -->
+  <header class="bg-ivory/95 backdrop-blur-md border-b border-hairline">
+    <nav aria-label="Portal Navigation" class="max-w-[1440px] mx-auto px-8 h-16 flex items-center justify-between gap-6">
+      <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="flex items-center gap-2 shrink-0">
+        <span class="font-display text-[26px] font-semibold tracking-tight text-ink">
+          Darzi<span class="italic text-oxblood">OS</span>
+        </span>
+      </a>
+
+      <!-- Center Circular Oxblood Atelier Emblem -->
+      <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" aria-label="Darzi Atelier Home" class="w-9 h-9 rounded-full bg-oxblood text-white flex items-center justify-center shrink-0 shadow-sm hover:opacity-90 transition-opacity">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_cut</span>
+      </a>
+
+      <div class="flex items-center gap-4 shrink-0">
+        <span class="hidden sm:inline-block font-mono text-[11px] tracking-widest uppercase text-ink-muted">Atelier Vault</span>
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="rounded-full border border-hairline bg-paper px-4 py-1.5 text-[11px] font-semibold tracking-widest uppercase text-ink hover:border-oxblood hover:text-oxblood transition-colors whitespace-nowrap">
+          Public Site →
+        </a>
+      </div>
+    </nav>
+    <div class="tape-ruler w-full" aria-hidden="true"></div>
+  </header>
+
+  <!-- Centered Editorial Auth Card -->
+  <main class="flex-1 flex items-center justify-center px-6 py-14">
+    <div class="w-full max-w-md space-y-6">
+      <section class="bg-ivory border border-hairline p-8 md:p-10 space-y-7 shadow-sm">
+        <div class="text-center space-y-3">
+          <div class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-oxblood font-semibold">
+            <span class="w-2 h-2 rounded-full bg-oxblood"></span>
+            <span>Private Administrator Access</span>
+          </div>
+          <div>
+            <h1 class="font-body text-[30px] font-medium tracking-tight text-ink">
+              Darzi <span class="font-display italic font-semibold text-oxblood">CMS Portal</span>
+            </h1>
+            <p class="text-[14px] text-ink-muted mt-1">
+              Sign in to manage atelier inquiries, licenses, and studio ledgers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Auth Mode Segmented Switch -->
+        <div class="rounded-full bg-paper border border-hairline p-1 grid grid-cols-2 gap-1" role="tablist" aria-label="Authentication method">
+          <button type="button" id="tabCredentials" role="tab" aria-selected="true" class="rounded-full bg-oxblood text-white py-2 text-[11px] font-semibold tracking-widest uppercase transition-colors">
+            Email &amp; Password
+          </button>
+          <button type="button" id="tabPasscode" role="tab" aria-selected="false" class="rounded-full text-ink-muted py-2 text-[11px] font-semibold tracking-widest uppercase hover:text-ink transition-colors">
+            Vault Passcode
+          </button>
+        </div>
+
+        <form id="loginForm" class="space-y-5">
+          <div id="credentialsFields" class="space-y-4">
+            <label class="block space-y-2">
+              <span class="block font-mono text-[11px] uppercase tracking-widest text-ink-muted">Administrator Email</span>
+              <input type="email" autocomplete="username" required placeholder="admin@atelier.in" class="w-full bg-paper border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/60 focus:border-oxblood focus:ring-0">
+            </label>
+            <label class="block space-y-2">
+              <span class="block font-mono text-[11px] uppercase tracking-widest text-ink-muted">Password</span>
+              <input type="password" autocomplete="current-password" required placeholder="Enter password" class="w-full bg-paper border border-hairline px-4 py-3 text-[14px] text-ink placeholder:text-ink-muted/60 focus:border-oxblood focus:ring-0">
+            </label>
+          </div>
+
+          <div id="passcodeFields" class="hidden space-y-4">
+            <label class="block space-y-2">
+              <span class="block font-mono text-[11px] uppercase tracking-widest text-ink-muted">Hardware Vault Passcode</span>
+              <input type="password" inputmode="numeric" autocomplete="one-time-code" placeholder="Enter 6-digit passcode" class="w-full bg-paper border border-hairline px-4 py-3 font-mono text-[14px] tracking-widest text-ink placeholder:text-ink-muted/60 focus:border-oxblood focus:ring-0 tabular-nums">
+            </label>
+          </div>
+
+          <a href="../darzi-editorial-admin-dashboard/DarziEditorialAdminDashboard.html" class="block text-center w-full rounded-full bg-oxblood text-white py-3.5 text-[12px] font-semibold tracking-widest uppercase hover:opacity-90 transition-opacity">
+            Sign In to CMS →
+          </a>
+        </form>
+
+        <div class="pt-5 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-ink-muted">
+          <span class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] text-oxblood" aria-hidden="true">lock</span>
+            Local-First Enclave
+          </span>
+          <span class="tabular-nums">AES-256 · Offline Ready</span>
+        </div>
+      </section>
+
+      <div class="text-center">
+        <a href="../darzi-editorial-homepage/DarziEditorialHomepage.html" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-widest text-ink-muted hover:text-oxblood transition-colors">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">arrow_back</span>
+          Return to Public Website
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="bg-ivory border-t border-hairline">
+    <div class="max-w-[1440px] mx-auto px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-ink-muted">
+      <div>© 2026 Darzi Atelier Systems. Built for Master Tailors.</div>
+      <div class="flex items-center gap-6 font-mono text-[11px] uppercase tracking-widest">
+        <a href="../darzi-editorial-privacy/DarziEditorialPrivacy.html" class="hover:text-oxblood transition-colors">Privacy</a>
+        <a href="../darzi-editorial-terms/DarziEditorialTerms.html" class="hover:text-oxblood transition-colors">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const tabCredentials = document.getElementById('tabCredentials');
+    const tabPasscode = document.getElementById('tabPasscode');
+    const credentialsFields = document.getElementById('credentialsFields');
+    const passcodeFields = document.getElementById('passcodeFields');
+
+    function setMode(mode) {
+      const isCreds = mode === 'creds';
+      credentialsFields.classList.toggle('hidden', !isCreds);
+      passcodeFields.classList.toggle('hidden', isCreds);
+      tabCredentials.setAttribute('aria-selected', String(isCreds));
+      tabPasscode.setAttribute('aria-selected', String(!isCreds));
+      tabCredentials.className = isCreds
+        ? 'rounded-full bg-oxblood text-white py-2 text-[11px] font-semibold tracking-widest uppercase transition-colors'
+        : 'rounded-full text-ink-muted py-2 text-[11px] font-semibold tracking-widest uppercase hover:text-ink transition-colors';
+      tabPasscode.className = !isCreds
+        ? 'rounded-full bg-oxblood text-white py-2 text-[11px] font-semibold tracking-widest uppercase transition-colors'
+        : 'rounded-full text-ink-muted py-2 text-[11px] font-semibold tracking-widest uppercase hover:text-ink transition-colors';
+    }
+
+    tabCredentials.addEventListener('click', () => setMode('creds'));
+    tabPasscode.addEventListener('click', () => setMode('passcode'));
+  </script>
+
+
+</body></html>
